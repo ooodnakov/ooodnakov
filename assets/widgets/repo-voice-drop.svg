@@ -13,8 +13,8 @@
 
   <text class="title" x="22" y="32">voice-drop</text>
   <text class="text" x="22" y="58">Drop a file → Telegram voice, round video or document.</text>
-  <circle cx="28" cy="91" r="5" fill="#dea584" />
-  <text class="muted" x="40" y="95">Rust</text>
+  <circle cx="28" cy="91" r="5" fill="#3572A5" />
+  <text class="muted" x="40" y="95">Python</text>
   <text class="muted" x="155" y="95">★ 2</text>
   <text class="muted" x="215" y="95">⑂ 0</text>
 
