@@ -13,23 +13,23 @@
 
   <text class="title" x="22" y="34">Top languages</text>
   <text class="muted" x="22" y="52">Aggregated from public non-fork repositories</text>
-  <rect x="22" y="60" width="122" height="10" rx="5" fill="#DA5B0B" />
-  <rect x="144" y="60" width="117" height="10" rx="5" fill="#3572A5" />
-  <rect x="261" y="60" width="69" height="10" rx="5" fill="#3178c6" />
-  <rect x="330" y="60" width="28" height="10" rx="5" fill="#A97BFF" />
-  <rect x="358" y="60" width="16" height="10" rx="5" fill="#89e051" />
-  <rect x="374" y="60" width="14" height="10" rx="5" fill="#f1e05a" />
-  <circle cx="27" cy="94" r="5" fill="#DA5B0B" />
-  <text class="text" x="40" y="98">Jupyter Notebook 29.5%</text>
+  <rect x="22" y="60" width="139" height="10" rx="5" fill="#3178c6" />
+  <rect x="161" y="60" width="91" height="10" rx="5" fill="#3572A5" />
+  <rect x="252" y="60" width="88" height="10" rx="5" fill="#DA5B0B" />
+  <rect x="340" y="60" width="20" height="10" rx="5" fill="#A97BFF" />
+  <rect x="360" y="60" width="17" height="10" rx="5" fill="#563d7c" />
+  <rect x="377" y="60" width="12" height="10" rx="5" fill="#89e051" />
+  <circle cx="27" cy="94" r="5" fill="#3178c6" />
+  <text class="text" x="40" y="98">TypeScript 34.4%</text>
   <circle cx="27" cy="116" r="5" fill="#3572A5" />
-  <text class="text" x="40" y="120">Python 28.4%</text>
-  <circle cx="27" cy="138" r="5" fill="#3178c6" />
-  <text class="text" x="40" y="142">TypeScript 16.8%</text>
+  <text class="text" x="40" y="120">Python 22.6%</text>
+  <circle cx="27" cy="138" r="5" fill="#DA5B0B" />
+  <text class="text" x="40" y="142">Jupyter Notebook 21.7%</text>
   <circle cx="220" cy="94" r="5" fill="#A97BFF" />
-  <text class="text" x="233" y="98">Kotlin 6.7%</text>
-  <circle cx="220" cy="116" r="5" fill="#89e051" />
-  <text class="text" x="233" y="120">Shell 3.8%</text>
-  <circle cx="220" cy="138" r="5" fill="#f1e05a" />
-  <text class="text" x="233" y="142">JavaScript 3.5%</text>
+  <text class="text" x="233" y="98">Kotlin 4.9%</text>
+  <circle cx="220" cy="116" r="5" fill="#563d7c" />
+  <text class="text" x="233" y="120">CSS 4.1%</text>
+  <circle cx="220" cy="138" r="5" fill="#89e051" />
+  <text class="text" x="233" y="142">Shell 2.9%</text>
 
 </svg>
