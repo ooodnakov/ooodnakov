@@ -14,15 +14,15 @@
   <text class="title" x="22" y="34">Top languages</text>
   <text class="muted" x="22" y="52">Aggregated from public non-fork repositories</text>
   <rect x="22" y="60" width="170" height="10" rx="5" fill="#3178c6" />
-  <rect x="192" y="60" width="86" height="10" rx="5" fill="#3572A5" />
-  <rect x="278" y="60" width="68" height="10" rx="5" fill="#DA5B0B" />
-  <rect x="346" y="60" width="17" height="10" rx="5" fill="#563d7c" />
-  <rect x="363" y="60" width="15" height="10" rx="5" fill="#A97BFF" />
-  <rect x="378" y="60" width="9" height="10" rx="5" fill="#8b949e" />
+  <rect x="192" y="60" width="87" height="10" rx="5" fill="#3572A5" />
+  <rect x="279" y="60" width="68" height="10" rx="5" fill="#DA5B0B" />
+  <rect x="347" y="60" width="17" height="10" rx="5" fill="#563d7c" />
+  <rect x="364" y="60" width="15" height="10" rx="5" fill="#A97BFF" />
+  <rect x="379" y="60" width="9" height="10" rx="5" fill="#8b949e" />
   <circle cx="27" cy="94" r="5" fill="#3178c6" />
-  <text class="text" x="40" y="98">TypeScript 42.9%</text>
+  <text class="text" x="40" y="98">TypeScript 42.7%</text>
   <circle cx="27" cy="116" r="5" fill="#3572A5" />
-  <text class="text" x="40" y="120">Python 21.6%</text>
+  <text class="text" x="40" y="120">Python 21.9%</text>
   <circle cx="27" cy="138" r="5" fill="#DA5B0B" />
   <text class="text" x="40" y="142">Jupyter Notebook 17.1%</text>
   <circle cx="220" cy="94" r="5" fill="#563d7c" />
